@@ -1,0 +1,6 @@
+{
+  "name": "استوديو أبو تمام - Studio Abu Tammam",
+  "description": "استوديو احترافي لتركيب الصور والأزياء وطباعة صور الهوية مقاس 4R بدقة 300 DPI مع دعم كامل للعمل بدون إنترنت.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
